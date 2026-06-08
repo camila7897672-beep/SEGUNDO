@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>2ºaoTech+</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to bottom, #dbeeff, #b7d7f5);
+            color: #1b2a41;
+        }
+
+        /* MENU */
+        header{
+            background-color: #7eaed9;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1{
+            color: white;
+            font-size: 32px;
+        }
+
+        nav ul{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li button{
+            background: none;
+            border: none;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        nav ul li button:hover{
+            color: #dbeeff;
+        }
+
+        /* PÁGINA INICIAL */
+        #paginaInicial{
+            display: block;
+        }
+
+        .banner{
+            text-align: center;
+            padding: 40px;
+        }
+
+        .banner img{
+            width: 80%;
+            max-width: 850px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        }
+
+        .descricao{
+            text-align: center;
+            padding: 30px;
+            font-size: 21px;
+            line-height: 1.7;
+        }
+
+        .funcionalidades{
+            background-color: rgba(255,255,255,0.7);
+            margin: 30px;
+            padding: 30px;
+            border-radius: 20px;
+        }
+
+        .funcionalidades h2{
+            text-align: center;
+            color: #4a7ba7;
+            margin-bottom: 20px;
+        }
+
+        .funcionalidades ul{
+            list-style: square;
+            padding-left: 30px;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        .funcionalidades a{
+            text-decoration: none;
+            color: #1b2a41;
+            font-weight: bold;
+        }
+
+        .funcionalidades a:hover{
+            color: #4a7ba7;
+        }
+
+        /* PÁGINA DAS ABAS */
+        #olaMundo{
+            display: none;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 40px;
+        }
+
+        button{
+            background-color: #7eaed9;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 18px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background-color: #5f95c7;
+            transform: scale(1.05);
+        }
+
+        /* RODAPÉ */
+        footer{
+            background-color: #7eaed9;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- PÁGINA INICIAL -->
+    <div id="paginaInicial">
+
+        <!-- MENU -->
+        <header>
+
+            <h1>2ºãoTech+</h1>
+
+            <nav>
+                <ul>
+                    <li><button onclick="abrirPagina('inicio')">Início</button></li>
+                    <li><button onclick="abrirPagina('cursos')">Cursos</button></li>
+                    <li><button onclick="abrirPagina('projetos')">Projetos</button></li>
+                    <li><button onclick="abrirPagina('atividades')">Atividades</button></li>
+                    <li><button onclick="abrirPagina('turma')">Nossa Turma</button></li>
+                    <li><button onclick="abrirPagina('informacoes')">Mais Informações</button></li>
+                </ul>
+            </nav>
+
+        </header>
+
+        <!-- IMAGEM -->
+        <section class="banner">
+
+            <img src="ftturma.PNG">
+
+        </section>
+
+        <!-- DESCRIÇÃO -->
+        <section class="descricao">
+
+            <h2>Bem-vindos ao 2ºãoTech+</h2>
+
+            <p>
+                O 2ºãoTech+ foi criado para ajudar os alunos a aprender de forma mais prática, organizada e moderna. Aqui, você encontra um espaço pensado especialmente para facilitar os estudos, desenvolver novas habilidades e tornar o aprendizado mais interessante no dia a dia escolar.
+
+                <br><br>
+
+                Além disso, a plataforma incentiva a criatividade, a colaboração e o uso da tecnologia como apoio para o crescimento acadêmico e pessoal.
+
+                <br><br>
+
+                Nosso objetivo é transformar a experiência escolar em algo mais dinâmico, intuitivo e conectado com o futuro, preparando os alunos para novos desafios dentro e fora da escola.
+            </p>
+
+        </section>
+
+        <!-- FUNCIONALIDADES -->
+        <section class="funcionalidades">
+
+            <h2>Funcionalidades da Plataforma</h2>
+
+            <ul>
+                <li>Projetos de programação</li>
+
+                <li>
+                    <a href="https://www.instagram.com/2aano.luiza/reels/" 
+                    target="_blank">
+                        Vídeos Educativos ▶
+                    </a>
+                </li>
+
+                <li>Atividades práticas</li>
+                <li>Área exclusiva do estudante</li>
+
+                <li>
+                    <a href="Calendario-Escolar-Organizacao-Anual-2026-4.pdf"
+                    target="_blank">
+                        Calendário Escolar 📅
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer>
+
+            <p>Desenvolvido pela dupla Camila e Lucas | 2º Ano EMTIP 2026</p>
+
+        </footer>
+
+    </div>
+
+    <!-- PÁGINA DAS ABAS -->
+    <div id="olaMundo">
+
+        <div style="
+            background-color: rgba(255,255,255,0.8);
+            padding: 40px;
+            border-radius: 20px;
+            width: 80%;
+            max-width: 1000px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        ">
+
+            <h1 id="tituloPagina" style="
+                color: #4a7ba7;
+                margin-bottom: 25px;
+                font-size: 45px;
+                text-align: center;
+            ">
+                Sobre o 2ºãoTech+
+            </h1>
+
+            <p id="textoPagina" style="
+                font-size: 20px;
+                line-height: 1.8;
+                color: #1b2a41;
+                text-align: justify;
+            ">
+            </p>
+
+            <div style="text-align: center; margin-top: 30px;">
+
+                <button onclick="voltarPagina()">
+                    Voltar para Página Inicial
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function abrirPagina(tipo){
+
+            document.getElementById("paginaInicial").style.display = "none";
+
+            document.getElementById("olaMundo").style.display = "flex";
+
+            // INÍCIO
+            if(tipo == "inicio"){
+
+                document.getElementById("tituloPagina").innerHTML = "Sobre o 2ºãoTech+";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                O 2ºãoTech+ foi desenvolvido pelos alunos CAMILA e LUCAS como parte de uma atividade de Programação e Desenvolvimento Web, unindo criatividade, tecnologia e inovação em um único projeto.
+
+                <br><br>
+
+                Somos estudantes do Curso Técnico em Informática, e criamos esta plataforma com o objetivo de tornar o ambiente escolar mais moderno, organizado e interativo para alunos e professores.
+
+                <br><br>
+
+                O site foi pensado para facilitar o aprendizado, incentivar o uso da tecnologia na educação e oferecer uma experiência mais dinâmica dentro da escola.
+
+                <br><br>
+
+                A plataforma poderá auxiliar os alunos no acesso a conteúdos, atividades, informações escolares, ferramentas educativas e recursos que ajudam no desenvolvimento acadêmico e pessoal.
+
+                <br><br>
+
+                Além disso, o 2ºãoTech+ também poderá ajudar professores, oferecendo um espaço mais prático para compartilhar materiais, organizar atividades, divulgar avisos e aproximar ainda mais a comunicação com os estudantes.
+
+                <br><br>
+
+                Nosso projeto busca mostrar como a tecnologia pode transformar a educação de forma criativa, acessível e eficiente, preparando os alunos para um futuro cada vez mais conectado ao mundo digital.
+                
+                `;
+            }
+
+            // CURSOS
+            else if(tipo == "cursos"){
+
+                document.getElementById("tituloPagina").innerHTML = "Sobre o Nosso Curso";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                Nós somos alunos do Curso Técnico em Informática, oferecido pela SEE/MG em Nova Era, e ao longo do curso estamos aprendendo muito sobre tecnologia, programação e desenvolvimento digital.
+
+                <br><br>
+
+                Durante as aulas, temos contato com conteúdos como desenvolvimento web, lógica de programação, sistemas computacionais e outras áreas importantes da informática.
+
+                <br><br>
+
+                Além do aprendizado técnico, o curso também nos incentiva a desenvolver criatividade, trabalho em equipe e novas ideias através da tecnologia.
+
+                <br><br>
+
+                Foi através desses conhecimentos que conseguimos desenvolver o 2ºãoTech+, colocando em prática tudo o que estamos aprendendo no curso.
+
+                <br><br>
+
+                Nosso objetivo com esse projeto é mostrar como a tecnologia pode ajudar na educação, tornando o ambiente escolar mais moderno, interativo e acessível para alunos e professores.
+
+                <br><br>
+
+                O curso tem sido uma experiência muito importante para nós, porque além de preparar para o mercado de trabalho, também nos ajuda a descobrir novas habilidades e possibilidades dentro da área da tecnologia.
+                
+                `;
+            }
+
+            // PROJETOS
+            else if(tipo == "projetos"){
+
+                document.getElementById("tituloPagina").innerHTML = "Projetos";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                Dentro do curso técnico, desenvolvemos diversos projetos relacionados à tecnologia e programação.
+
+                <br><br>
+
+                O 2ºãoTech+ é um exemplo desses projetos, criado com HTML, CSS e JavaScript para representar uma plataforma digital voltada à educação.
+
+                <br><br>
+
+                Através desses projetos, aprendemos a trabalhar em equipe, resolver problemas e colocar nossas ideias em prática utilizando ferramentas da programação web.
+                
+                `;
+            }
+
+            // ATIVIDADES
+            else if(tipo == "atividades"){
+
+                document.getElementById("tituloPagina").innerHTML = "Atividades";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                Durante as aulas realizamos diversas atividades práticas envolvendo programação, lógica computacional, desenvolvimento de sistemas e criação de páginas web.
+
+                <br><br>
+
+                Essas atividades ajudam no desenvolvimento do raciocínio lógico, da criatividade e da capacidade de solucionar problemas utilizando tecnologia.
+                
+                `;
+            }
+
+            // NOSSA TURMA
+            else if(tipo == "turma"){
+
+                document.getElementById("tituloPagina").innerHTML = "Nossa Experiência no Curso 🌪️💻";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                Fazer parte do Curso Técnico em Informática tem sido uma experiência muito especial para nossa turma.
+
+                <br><br>
+
+                Ao longo do curso, estamos aprendendo não apenas sobre programação e tecnologia, mas também sobre criatividade, trabalho em equipe e desenvolvimento de projetos que podem fazer diferença no ambiente escolar e no nosso futuro.
+
+                <br><br>
+
+                Nossa turma carrega a identidade do Furacão, algo que representa muito bem nossa união, energia e determinação.
+
+                <br><br>
+
+                Assim como um furacão, buscamos sempre evoluir, aprender coisas novas e superar desafios juntos, transformando ideias em projetos criativos e inovadores.
+
+                <br><br>
+
+                Cada atividade realizada durante o curso nos ajuda a desenvolver novas habilidades e a enxergar a tecnologia de uma forma mais prática e interessante.
+
+                <br><br>
+
+                O desenvolvimento do 2ºãoTech+ é uma prova disso, pois conseguimos colocar em prática vários conhecimentos aprendidos em sala de aula, mostrando a força, a criatividade e o potencial da nossa turma.
+
+                <br><br>
+
+                Mais do que aprender informática, estamos construindo experiências, amizades e conhecimentos que irão nos acompanhar dentro e fora da escola.
+                
+                `;
+            }
+
+            // MAIS INFORMAÇÕES
+            else if(tipo == "informacoes"){
+
+                document.getElementById("tituloPagina").innerHTML = "Mais Informações";
+
+                document.getElementById("textoPagina").innerHTML = `
+                
+                <div style="text-align: center; margin-bottom: 30px;">
+
+                    <img src="camila1.PNG" 
+                    style="
+                        width: 220px;
+                        border-radius: 20px;
+                        margin-right: 20px;
+                        box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+                    ">
+
+                    <img src="lucas.png" 
+                    style="
+                        width: 220px;
+                        border-radius: 20px;
+                        box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+                    ">
+
+                </div>
+                
+                O projeto 2ºãoTech+ foi desenvolvido com o objetivo de modernizar o ambiente escolar através da tecnologia.
+
+                <br><br>
+
+                A plataforma busca oferecer mais praticidade, organização e interação entre alunos e professores, incentivando o uso da informática dentro da educação.
+
+                <br><br>
+
+                Desenvolvido pelos alunos CAMILA e LUCAS, o projeto representa criatividade, inovação e aplicação prática dos conhecimentos adquiridos no Curso Técnico em Informática.
+                
+                `;
+            }
+
+        }
+
+        function voltarPagina(){
+
+            document.getElementById("olaMundo").style.display = "none";
+
+            document.getElementById("paginaInicial").style.display = "block";
+
+        }
+
+    </script>
+
+</body>
+
+</html>
